@@ -46,7 +46,6 @@ streamlit run app.py
 
 Visit `http://localhost:8501` in your browser!
 
-## 📸 Screenshots
 
 The app includes:
 - **Add Expense** - Simple form to record transactions
